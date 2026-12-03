@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Estoque e Materiais",
+  "description": "Controle de estoque integrado ao Google Sheets por meio de operações de entrada, saída e inserção de materiais com cabeçalhos identificados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
