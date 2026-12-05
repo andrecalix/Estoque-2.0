@@ -1,8 +1,9 @@
 {
   "projectId": "estoque-2-0",
   "appId": "1:439645764937:web:c6f6a5833df3044eb3ae98",
-  "apiKey": "AIzaSyAovqpgLHqpllR6Sf0GyogqGa1Rk82B4is",
+  "apiKey": "AIzaSyAovqpgLHqpllR6SfOGyogqGa1Rk82B4is",
   "authDomain": "estoque-2-0.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
   "storageBucket": "estoque-2-0.firebasestorage.app",
   "messagingSenderId": "439645764937",
   "measurementId": ""
